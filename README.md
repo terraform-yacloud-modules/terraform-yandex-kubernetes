@@ -131,12 +131,6 @@ terraform apply -var folder_id=<id-каталога>
 terraform destroy -var folder_id=<id-каталога>
 ```
 
-## Требования
-
-Модуль требует Terraform `>= 1.3`, провайдер `yandex-cloud/yandex` версии
-`>= 0.234.0` и провайдер `hashicorp/tls` версии `>= 3.1.0`. Полные таблицы
-входных параметров и выходных значений приведены ниже.
-
 <!-- BEGIN_TF_DOCS -->
 ## Requirements
 
