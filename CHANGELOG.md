@@ -1,3 +1,7 @@
+## v1.70.0 - 2026-11-29
+### Features
+- 5823cdc feat: add cluster IAM members and multiple pod CIDR ranges ([#141](https://github.com/terraform-yacloud-modules/terraform-yandex-kubernetes/pull/141))
+
 ## v1.69.0 - 2026-11-21
 ### Features
 - 3f91095 feat: support workload_identity_federation on node groups ([#136](https://github.com/terraform-yacloud-modules/terraform-yandex-kubernetes/pull/136))
